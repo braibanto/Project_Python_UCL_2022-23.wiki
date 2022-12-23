@@ -34,4 +34,4 @@ Notre programme réalise les objectifs suivants :
 > * * optimisation sous contrainte
 
 
-* Simulation des prix des actifs (type Random Walk) sur une période de 252 jours et calcul des 2 portefeuilles optimum (Sharp Rtio Max et risque minimum)
+* Simulation des prix des actifs (type Random Walk) sur une période de 252 jours et calcul des 2 portefeuilles optimum (Sharp Ratio Max et risque minimum)
