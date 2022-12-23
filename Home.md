@@ -1,4 +1,4 @@
-ABSTRACT
+**ABSTRACT**
 
 La théorie moderne du portefeuille développé par Markowitz (frontière efficiente) est un modèle d'allocations d'actifs visant à optimiser le couple rendement / risque d'un portefeuille boursier. Cette théorie permet de sélectionner des actifs dans une optique de diversification. Pour lui, le concept de diversification du portefeuille est à la base des choix d'investissements mais ce n'est pas suffisant, il faut optimiser cette diversification. Les actifs doivent être sélectionnés de manière globale en tenant compte des différentes corrélations entre leurs variations. L'objectif étant de réduire le risque au maximum pour un niveau de rendement donné. C'est le principe de la frontière efficiente.
 
